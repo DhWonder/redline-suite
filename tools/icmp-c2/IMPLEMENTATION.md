@@ -1,6 +1,6 @@
 # ICMP C2 — Lab Implementation Notes
 
-Authorised cybersecurity coursework. Documents how we built
+Authorised lab use only (own hosts and lab VMs), built for detection research. Documents how we built
 `tools/icmp-c2` (controller + agent) function by function: what each piece
 does, why it exists, and where AI-assisted iteration changed it. Original
 base was a **pull-only Scapy ICMP PoC**; AI did not one-shot the final

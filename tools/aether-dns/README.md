@@ -1,6 +1,6 @@
 # aether-dns
 
-DNS tunnelling C2 for authorised labs and coursework.
+DNS tunnelling C2 for authorised lab use only (own hosts and lab VMs), built for detection research.
 
 A controller and an agent talk over DNS queries. Upstream data is compressed
 with zlib, encrypted with AES-256-GCM, then carried as base32 labels
@@ -47,7 +47,7 @@ sudo python3 aether_server.py --key-hex "$AETHER_KEY" ...
 python3 aether_agent.py -s 192.0.2.10 --key-hex "$AETHER_KEY"
 ```
 
-For a quick classroom demo only:
+For a quick lab demo only:
 
 ```bash
 sudo python3 aether_server.py --demo-key
@@ -85,10 +85,10 @@ Console output prints on the controller; fetched files land as `loot_*`.
 
 ## Lab notes
 
-- Port 53 is noisy on the public internet; for AWS or classroom networks you
+- Port 53 is noisy on the public internet; for AWS or restricted lab networks you
   can raise `--port` on both sides (e.g. 5353) if your lab allows it.
 - Only point the agent at **your** controller.
-- Authorised labs and coursework only — see the suite [DISCLAIMER.md](../../DISCLAIMER.md).
+- Authorised lab use only (own hosts and lab VMs), built for detection research — see the suite [DISCLAIMER.md](../../DISCLAIMER.md).
 
 ## Limitations
 

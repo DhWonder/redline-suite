@@ -1,6 +1,6 @@
 # icmp-c2
 
-ICMP echo C2 for authorised labs and coursework.
+ICMP echo C2 for authorised lab use only (own hosts and lab VMs), built for detection research.
 
 The **agent beacons first** (`CMD!BEACON|<id>`, ICMP type **8**) on an interval
 with optional jitter. The controller queues menu tasks and answers the next
@@ -102,7 +102,7 @@ IP changes.
 - ICMP seq is 16-bit; very large file fetches can wrap chunk indices
 - Hard kill (`kill -9`) can leave `icmp_echo_ignore_all=1` until you reset it:
   `sudo sysctl -w net.ipv4.icmp_echo_ignore_all=0`
-- Some campus / CGNAT paths still drop ICMP entirely — use host-only / same L2
+- Some restricted / CGNAT paths still drop ICMP entirely — use host-only / same L2
   if echo replies never arrive
 
 ## Build notes
@@ -110,5 +110,5 @@ IP changes.
 See [IMPLEMENTATION.md](./IMPLEMENTATION.md) for the function-by-function lab
 build story (AI-assisted iteration, NAT lesson).
 
-Authorised labs and coursework only — see the suite
+Authorised lab use only (own hosts and lab VMs), built for detection research — see the suite
 [DISCLAIMER.md](../../DISCLAIMER.md).

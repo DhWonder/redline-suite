@@ -208,7 +208,7 @@ def background_sniffer() -> None:
 
 def parse_args():
     ap = argparse.ArgumentParser(
-        description="ICMP C2 controller — authorised lab / coursework only."
+        description="ICMP C2 controller — authorised lab use only (own hosts and lab VMs); detection research."
     )
     ap.add_argument(
         "--target",
