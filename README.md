@@ -9,7 +9,7 @@ products.
 
 ## Still a work in progress
 
-Small tools for authorised labs and coursework. Each one does a specific job,
+Small tools for authorised lab use only (own hosts and lab VMs), built for detection research. Each one does a specific job,
 runs without a service behind it, and has its own README with the limitations
 written down. Nothing here is meant for use against systems you do not own or
 have written permission to test. See [DISCLAIMER.md](DISCLAIMER.md).

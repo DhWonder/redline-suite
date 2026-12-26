@@ -226,7 +226,7 @@ def execute_beacon_cycle() -> None:
 
 def parse_args():
     ap = argparse.ArgumentParser(
-        description="Aether DNS C2 agent — authorised lab / coursework only."
+        description="Aether DNS C2 agent — authorised lab use only (own hosts and lab VMs); detection research."
     )
     ap.add_argument(
         "-s",

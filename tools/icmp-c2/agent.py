@@ -241,7 +241,7 @@ def parse_trigger(packet) -> None:
 
 def parse_args():
     ap = argparse.ArgumentParser(
-        description="ICMP C2 agent — authorised lab / coursework only."
+        description="ICMP C2 agent — authorised lab use only (own hosts and lab VMs); detection research."
     )
     ap.add_argument(
         "--server",

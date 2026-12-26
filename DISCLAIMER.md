@@ -1,6 +1,6 @@
 # Disclaimer
 
-These tools are for **authorised labs, coursework, and purple-team exercises** only.
+These tools are for **authorised lab use only** (own hosts and lab VMs), built for **detection research** and purple-team exercises.
 
 - Only use them against systems you own or have written permission to test.
 - Using them against networks or machines without authorisation is illegal.
